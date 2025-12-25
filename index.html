@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merry Christmas naka P'Seven 🎄</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #ffefef, #fff6e5);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      max-width: 350px;
+      width: 90%;
+      animation: pop 1s ease;
+    }
+    h1 {
+      color: #d94a38;
+    }
+    p {
+      font-size: 18px;
+      color: #444;
+    }
+    button {
+      margin-top: 20px;
+      padding: 12px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 30px;
+      background: #d94a38;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #b93b2c;
+    }
+    .hidden {
+      display: none;
+    }
+    @keyframes pop {
+      from { transform: scale(0.8); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🎄 ถึงพี่ในวันคริสต์มาส 🎄</h1>
+    <p id="text">มีอะไรจะบอก…</p>
+    <button onclick="showMessage()">กดหน่อยสิ 🎁</button>
+    <p id="message" class="hidden">ขอบคุณที่เข้ามาทำให้ช่วงเวลานี้มีความสุขขึ้นนะ 💖<br>ขอบคุณที่รับเเอดไอจี เเละ คุยด้วยกัน ฮ็อปป เขินอ่ะ เกิดมาไม่เคยทำอะไรเเบบนี้เลยย คริสต์มาสนี้เราไม่ได้ขออะไรเลย
+เพราะสิ่งที่อยากได้…กำลังอ่านอยู่นี่แหละ อ้ะล้อเล่น555 ขอให้ทุกวันที่เหลือของปีนี้ มีความสุขมากขึ้นเรื่อยๆและหวังว่าหนูจะได้เป็นหนึ่งในความสุขของพี่ด้วยนะ 💕 ขอให้ของขวัญทุกชิ้นที่พี่ได้รับ สู้ความสุขที่หนูขอให้พี่ไม่ได้เลย เพราะสิ่งที่หนูอยากให้มากที่สุด คือรอยยิ้มของพี่😊 ขอให้หลับฝันดีฝันถึงหนูทุกคืนฮ็อป สุดท้ายนี้ ลูเยิป เลิฟยูนะคะ</p>
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById('message').classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>
